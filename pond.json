@@ -1,6 +1,11 @@
 {
-  "title": "CYBER KOI POND",
-  "subtitle": "ORGANIC INSTINCT. MACHINE INTELLIGENCE.",
-  "theme": "teal",
-  "robotic": true
+  "title": "PARSHVI'S CYBER KOI POND",
+  "subtitle": "UNDERSTANDING BEYOND PREDICTION.",
+  "theme": "midnight",
+  "robotic": true,
+  "ai_label_1": "EXPLAINABLE",
+  "ai_label_2": "AI",
+  "deep_learning_label": "DEEP LEARNING",
+  "machine_learning_label": "APPLIED ML",
+  "cybersecurity_label": "XAI FORENSICS"
 }
